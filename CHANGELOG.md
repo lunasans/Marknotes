@@ -1,3 +1,17 @@
+# Marknotes 1.1.1
+
+## Changed
+
+- Updated for game version 12.1.7, so Marknotes is no longer listed as out of date.
+
+---
+
+## Geändert
+
+- Angepasst an Spielversion 12.1.7, Marknotes gilt damit nicht mehr als veraltet.
+
+---
+
 # Marknotes 1.1.0
 
 ## New
